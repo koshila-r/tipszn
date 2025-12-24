@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tipszn</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="app.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>tipszn</h1>
+        <div class="wrapper">
+            <p>bill total:</p>
+            <input type="text" id="amount" placeholder="enter bill amount here">
+            <p>how'd it go?</p>
+            <select id="services">
+                <option selected disabled hidden>select</option>
+                <option value="0.25">25% - outstanding!</option>
+                <option value="0.20">20% - great!</option>
+                <option value="0.15">15% - pretty average</option>
+                <option value="0.10">10% - unpleasant, actually</option>
+                <option value="0.05">5% - terrible.</option>
+            </select>
+            <p>split between how many people?</p>
+            <input type="text" id="persons" placeholder="how many people">
+            <button id="calculate">Calculate</button>
+        </div>
+
+        <div class="tip">
+            <p>tip amount: $<span id="tip-amount">0</span><span id="tip-each"> each</span></p>
+            <p>total you owe: $<span id="total">0</span><span id="each"> each</span></p>
+        </div>
+    </div>
+</body>
+
+</html>
